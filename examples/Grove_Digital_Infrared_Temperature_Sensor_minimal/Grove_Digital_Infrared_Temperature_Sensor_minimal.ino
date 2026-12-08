@@ -1,3 +1,5 @@
+// minimal Beispiel um Temperaturen berührungslos zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include "MLX90615.h"
 
