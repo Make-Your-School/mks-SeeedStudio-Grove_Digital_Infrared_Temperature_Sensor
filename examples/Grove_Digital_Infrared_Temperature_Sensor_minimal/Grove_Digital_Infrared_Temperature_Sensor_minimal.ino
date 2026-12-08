@@ -24,7 +24,7 @@
 #endif // INCLUDED_I2C not defined
 
 void setup() {
-    Serial.begin(9600);
+    Serial.begin(115200);
     while (!Serial); // Only for native USB serial
     delay(2000); // Additional delay to allow open the terminal to see setup() messages
     Serial.println("Setup...");
