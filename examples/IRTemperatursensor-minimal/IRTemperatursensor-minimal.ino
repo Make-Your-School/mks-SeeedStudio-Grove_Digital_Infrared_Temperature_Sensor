@@ -19,7 +19,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Digital_Infrared_Temperature_Sensor_minimal.ino");
+    Serial.println("IRTemperatursensor-minimal.ino");
 }
 
 void loop() {
