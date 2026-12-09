@@ -1,5 +1,6 @@
 // minimal Beispiel um Temperaturen berührungslos zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor
 
 #include <I2cMaster.h>
 
